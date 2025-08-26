@@ -18,11 +18,11 @@ terraform_backend_defaults:
     bucket: lucas-a3u-gcs # supply existing bucket to store Terraform state
 
 vars:
-  deployment_name: lucas-a3u-customer-v1 # supply unique deployment name
-  project_id: supercomputer-testing # supply existing project id
-  region: europe-west1 # supply region with a3-ultragpu-8g capacity in reservation
-  zone: europe-west1-b # supply zone with a3-ultragpu-8g capacity in reservation
-  a3u_reservation_name: nvidia-h200-1743085800-1743081572  # supply a3-ultragpu-8g reservation name
+  deployment_name:  # supply unique deployment name
+  project_id:  # supply existing project id
+  region:  # supply region with a3-ultragpu-8g capacity in reservation
+  zone:  # supply zone with a3-ultragpu-8g capacity in reservation
+  a3u_reservation_name:   # supply a3-ultragpu-8g reservation name
   a3u_cluster_size: 2 # supply a3-ultragpu-8g reservation size
 
 # Additional provisioning models (pick only one), can be used to substitute `a3u_reservation_name`:
